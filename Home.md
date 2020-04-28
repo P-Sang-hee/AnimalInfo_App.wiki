@@ -1,1 +1,2 @@
-Welcome to the AnimalInfo_App wiki!
+1. [앱개발 계획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/1.-%EC%95%B1%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C)
+2. [동물 병원 정보 기록 기능 기획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/2.-%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90-%EC%A0%95%EB%B3%B4-%EA%B8%B0%EB%A1%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C)
