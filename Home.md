@@ -1,3 +1,4 @@
 1. [앱개발 계획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/1.-%EC%95%B1%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C)
 2. [동물 병원 정보 기록 기능 기획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/2.-%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90-%EC%A0%95%EB%B3%B4-%EA%B8%B0%EB%A1%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 3. [반려동물 정보 기록 기능 기획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/3.-%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC-%EC%A0%95%EB%B3%B4-%EA%B8%B0%EB%A1%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D)
+4. [같은 지역 내의 이용자 간 병원 정보 공유 기능 기획서](https://github.com/P-Sang-hee/AnimalInfo_App/wiki/4.-%EA%B0%99%EC%9D%80-%EC%A7%80%EC%97%AD-%EB%82%B4%EC%9D%98-%EC%9D%B4%EC%9A%A9%EC%9E%90-%EA%B0%84-%EB%B3%91%EC%9B%90-%EC%A0%95%EB%B3%B4-%EA%B3%B5%EC%9C%A0-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C)
